@@ -1,0 +1,7 @@
+IDEE: destructurer
+
+ERREUR_EVITEE: aucune. J'ai eu du mal a faire l'exo
+
+CHOIX: destructurer
+
+CONTRE_EXEMPLE: il faut remplacer undefined par un string avant de return pour que le type corresponde. Il faut utiliser un bloc 'if', marquer "bool??string" ne marche pas...
