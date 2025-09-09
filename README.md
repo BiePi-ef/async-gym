@@ -1,334 +1,445 @@
-# 🏋️ Async Gym - Entraînement JavaScript Moderne & TypeScript
+# 🎓 Async Gym - JavaScript Moderne & TypeScript
 
-**Version 1.0 | Pour étudiants 3A | Niveau intermédiaire/avancé**
+**Version 1.0 | Atelier autonome avec validation automatique**
 
-## 📋 Présentation
+## 📋 Vue d'ensemble
 
-Bienvenue dans **Async Gym**, un atelier autonome conçu pour maîtriser JavaScript moderne et TypeScript à travers la **pratique intensive**. Cet atelier couvre 25 niveaux progressifs, de ES6+ jusqu'aux patterns avancés de programmation asynchrone.
+Async Gym est un système d'entraînement autonome avec validation automatique pour enseigner JavaScript moderne et TypeScript par la pratique. L'atelier inclut un **système anti-IA intégré** et des **micro-livrables obligatoires** pour garantir l'authenticité du travail.
 
-**🎯 Objectif :** Développer une compréhension profonde des concepts async/await, concurrence, résilience et TypeScript avancé par la pratique.
-
----
-
-## ⚠️ RÈGLES ANTI-IA STRICTES
-
-### 🚫 Interdictions absolues
-
-L'utilisation d'IA générative (ChatGPT, Claude, Copilot, etc.) pour **générer du code de solution** est **STRICTEMENT INTERDITE**.
-
-### ✅ Utilisations tolérées
-
-L'IA est tolérée **uniquement** pour :
-- Expliquer un message d'erreur que vous ne comprenez pas
-- Reformuler un énoncé si la consigne n'est pas claire
-- Expliquer un concept théorique (pas d'implémentation)
-
-### 🛡️ Système anti-triche technique
-
-- **STUDENT_SEED obligatoire** : Votre environnement est personnalisé via `STUDENT_SEED=votre-nom`
-- **Dataset perturbé** : Chaque étudiant a des IDs et ordres différents
-- **Checks seedés** : Le runner logge un hash unique - impossible à contourner
-- **Contre-exemples** : Certains niveaux incluent des tests négatifs spécifiques à votre seed
-
-**⚖️ Conséquence :** Le code copié-collé d'IA ne passera pas les validations personnalisées.
+### Caractéristiques pédagogiques
+- **25 niveaux progressifs** (~7-8h pour la base L01-L20)
+- **Validation automatique** avec runner intégré
+- **Interface démo interactive** pour visualiser les concepts
+- **Système de seed personnalisé** anti-triche
+- **Micro-livrables** pour preuves de compréhension
 
 ---
 
-## 🚀 Installation & Setup
+## 🚀 Installation - À Faire MAINTENANT
 
-### Prérequis
-- Node.js 18+ 
-- Git
-- VS Code (recommandé)
-
-### Installation
+### 1. Récupération du code
 ```bash
-# 1. Cloner le repo (ou télécharger)
-git clone <repo-url>
+# Télécharger depuis le repo fourni
 cd async-gym
+```
 
-# 2. Définir votre seed (OBLIGATOIRE)
-export STUDENT_SEED="votre-nom-prenom"  # Linux/Mac
-set STUDENT_SEED=votre-nom-prenom       # Windows CMD
+### 2. Configuration de votre SEED (OBLIGATOIRE)
+```bash
+# Remplacez par votre vrai prénom-nom
+export STUDENT_SEED="prenom-nom-classe"
+# Exemple : export STUDENT_SEED="jean-dupont-3a"
 
-# 3. Installation et build
+# Windows CMD :
+set STUDENT_SEED=prenom-nom-classe
+```
+
+**⚠️ IMPORTANT :** Votre STUDENT_SEED doit être **unique** et **personnel**. Utilisez votre vrai nom.
+
+### 3. Installation des dépendances
+```bash
 npm run setup
+```
 
-# 4. Vérifier que tout fonctionne
+### 4. Test initial
+```bash
 npm run gym
 ```
+→ Vous devriez voir "0 niveaux passés" - c'est normal !
 
-### Démarrage développement
+---
+
+## ⚠️ RÈGLES ANTI-IA - LECTURE OBLIGATOIRE
+
+### 🚫 **STRICTEMENT INTERDIT**
+L'utilisation d'IA générative (ChatGPT, Claude, Copilot, etc.) pour **générer du code de solution** est **FORMELLEMENT INTERDITE**.
+
+### ✅ **AUTORISÉ UNIQUEMENT**
+- Expliquer un message d'erreur incompris
+- Reformuler un énoncé si la consigne n'est pas claire  
+- Expliquer un concept théorique (sans code d'implémentation)
+
+### 🛡️ **Détection Technique**
+
+#### Mécanisme technique
+1. **STUDENT_SEED obligatoire** - Le seed mélange l'ordre des items dans `data/items.json`
+2. **Perturbation du dataset** - Chaque étudiant a des IDs "faciles" différents
+3. **Hash et métriques trackées** - Durées moyennes, nb de retries, patterns détectés
+4. **Checks contre-exemples** - Tests négatifs sur certains niveaux
+
+**⚖️ Conséquence :** Échec automatique des validations + signalement
+
+---
+
+## 🎮 Comment ça fonctionne ?
+
+### 🏃‍♂️ Workflow par niveau
+
+**Pour chaque niveau LXX :**
+
+1. **Créer une branche Git**
+   ```bash
+   git checkout -b lvl01  # Exemple pour niveau 1
+   ```
+
+2. **Lire le mini-cours**
+   - Ouvrir `src/gym/levels.ts`
+   - Lire la section `LXX_COURSE` (~2-3 min de lecture)
+
+3. **Implémenter les fonctions**
+   - Compléter les fonctions `LXX_...` demandées
+   - Remplacer les `throw new Error('not implemented')`
+
+4. **Créer votre micro-livrable**
+   - Créer le fichier `notes/lvl01.txt` (adapté au niveau)
+   - **Format OBLIGATOIRE :**
+   ```
+   IDEE: [L'idée clé du niveau en une phrase]
+   
+   ERREUR_EVITEE: [Un piège que vous avez évité/appris]
+   
+   CHOIX: [Un choix d'implémentation et pourquoi]
+   
+   CONTRE_EXEMPLE: [Un cas où cette solution ne s'applique pas]
+   ```
+
+5. **Commit avec votre note**
+   ```bash
+   git add src/gym/levels.ts notes/lvl01.txt
+   git commit -m "L01: Destructuring - implémentation + note"
+   ```
+
+6. **Valider votre niveau**
+   ```bash
+   npm run gym
+   ```
+   → ✅ = niveau passé, ❌ = à corriger
+
+7. **Répéter** pour le niveau suivant
+
+### ⏱️ Tempo recommandée
+- **~17 minutes par niveau** d'effort actif
+- Si vous bloquez >30 min → passez au suivant, revenez plus tard
+- **Total base (L01-L20) :** ~6-7 heures
+- **Bonus (L21-L25) :** ~2 heures supplémentaires
+
+---
+
+## 🖥️ Environnement de Développement
+
+### Démarrage
 ```bash
-# Lance serveur + watch TypeScript + frontend
 npm run dev
-
-# Dans un autre terminal - tester le runner
-STUDENT_SEED=votre-nom npm run gym
 ```
+→ Lance serveur + watch TypeScript + interface
 
-**🌐 Accès :**
-- **Serveur API :** http://localhost:3000  
-- **Interface démo :** http://localhost:3000 (frontend)
-- **Runner validation :** `npm run gym`
+**Accès :**
+- **API :** http://localhost:3000/api/health
+- **Interface démo :** http://localhost:3000 
+- **Runner :** `npm run gym` (dans autre terminal)
+
+### Interface Interactive
+L'interface web vous permet de **voir les concepts en action** :
+- 🔍 Recherche avec debounce/throttle
+- ⚡ Tests de concurrence  
+- 💾 Cache TTL + métriques
+- 🚫 AbortController + timeout
+
+**💡 Conseil :** Ouvrez les DevTools (F12) → onglet Network pour observer les requêtes !
 
 ---
 
 ## 📚 Structure des Niveaux
 
-### 🏆 Barème (20 pts + 2 bonus)
+### 🏆 **Barème (20 pts + 2 bonus)**
 
-| Catégorie | Niveaux | Points | Description |
-|-----------|---------|---------|-------------|
-| **Bases & Parallélisme** | L01-L08 | 8 pts | ES6+, closures, event loop, Promise.all, concurrence |
-| **Résilience & Cache** | L09-L12 | 6 pts | Retry, timeout, AbortController, cache TTL, mémoïsation |  
-| **TypeScript Avancé** | L13-L17 | 4 pts | Type guards, generics, Result<T,E>, unions, null-safety |
-| **Fonctionnel & Metrics** | L18-L20 | 2 pts | Debounce/throttle, pipelines, métriques |
-| **Concepts Avancés** | L21-L25 | Bonus | Iterators, LRU, circuit breaker, rate limiter, EventEmitter |
-| **Micro-livrables** | Notes | +2 pts | Toutes les notes valides (format requis) |
+| **Catégorie** | **Niveaux** | **Points** | **Concepts** |
+|---------------|-------------|------------|--------------|
+| **Bases & Parallélisme** | L01-L08 | **8 pts** | ES6+, closures, event loop, Promise.all |
+| **Résilience & Cache** | L09-L12 | **6 pts** | Retry, timeout, AbortController, TTL |
+| **TypeScript Avancé** | L13-L17 | **4 pts** | Type guards, generics, unions |
+| **Fonctionnel & Metrics** | L18-L20 | **2 pts** | Debounce, pipelines, monitoring |
+| **Concepts Avancés** | L21-L25 | **Bonus** | Iterators, LRU, circuit breaker |
+| **Micro-livrables** | Notes | **+2 pts** | Toutes les notes au bon format |
 
-### ⏱️ Tempo recommandée
-- **~17 minutes par niveau** (temps d'effort, pas de blocage)
-- **Environ 7-8 heures** pour L01-L20 (base)
-- **2-3 heures supplémentaires** pour les bonus
-
-### 📖 Format de chaque niveau
-
-Chaque niveau contient :
-1. **Mini-cours** (100-180 mots) avec exemples
-2. **Objectifs techniques** (1-2 fonctions à implémenter)  
-3. **Erreurs fréquentes** à éviter
-4. **Tests automatiques** via le runner
-
----
-
-## 🔄 Workflow Git Imposé
-
-### Principe : Une branche par niveau
-
-```bash
-# Pour chaque niveau LXX :
-git checkout -b lvlXX
-# Exemple: git checkout -b lvl01
-
-# Travailler sur le niveau...
-# Implémenter dans src/gym/levels.ts
-# Écrire la note dans notes/lvlXX.txt
-
-# Commit avec note incluse
-git add src/gym/levels.ts notes/lvl01.txt
-git commit -m "L01: Destructuring et Spread - implémentation complète
-
-IDEE: Le destructuring permet d'extraire proprement des valeurs d'objets/arrays
-ERREUR_EVITEE: Ne pas oublier les accolades pour object destructuring  
-CHOIX: Utiliser spread pour cloner au lieu de Object.assign pour lisibilité
-CONTRE_EXEMPLE: Destructuring non applicable sur null/undefined sans optional chaining"
-
-# Valider avec le runner
-STUDENT_SEED=votre-nom npm run gym
-```
-
-### Structure des commits
-- **Sujet :** `LXX: Titre du niveau - statut`
-- **Corps :** Les 4 étiquettes obligatoires (voir section micro-livrables)
-
----
-
-## 📝 Micro-livrables Obligatoires
-
-### Format requis pour notes/lvlXX.txt
-
-**OBLIGATOIRE :** Chaque niveau doit avoir un fichier `notes/lvl01.txt`, `notes/lvl02.txt`, etc. avec **exactement** ces 4 étiquettes :
-
-```
-IDEE: [L'idée clé du niveau en une phrase]
-
-ERREUR_EVITEE: [Un piège que vous avez évité ou appris]
-
-CHOIX: [Un choix d'implémentation que vous avez fait et pourquoi]  
-
-CONTRE_EXEMPLE: [Un cas où cette solution ne s'applique pas ou a des limites]
-```
-
-### Exemple concret (notes/lvl01.txt)
-```
-IDEE: Le destructuring permet d'extraire facilement des propriétés spécifiques d'objets ou d'éléments de tableaux de manière déclarative et lisible.
-
-ERREUR_EVITEE: Ne pas confondre destructuring d'objet {...} avec destructuring d'array [...], et oublier les accolades pour l'objet de retour.
-
-CHOIX: J'ai utilisé l'opérateur spread pour créer de nouveaux objets plutôt que Object.assign car c'est plus concis et moderne, et ça évite les mutations accidentelles.
-
-CONTRE_EXEMPLE: Le destructuring ne fonctionne pas sur null ou undefined - il faut utiliser optional chaining (?.) ou valeurs par défaut pour éviter les erreurs runtime.
-```
-
-### ✅ Validation automatique
-Le runner vérifie :
-- Présence du fichier `notes/lvlXX.txt`  
-- Présence des 4 étiquettes exactes
-- Contenu non vide après chaque étiquette (minimum 5 caractères)
-
-**⚠️ Pas de validation sémantique** - on vérifie juste le format et la présence.
-
----
-
-## 🏃‍♂️ Utilisation du Runner
-
-### Lancement
-```bash
-# Avec votre seed (OBLIGATOIRE)
-STUDENT_SEED=votre-nom npm run gym
-
-# Ou définir la variable une fois
-export STUDENT_SEED="john-doe"
-npm run gym
-```
-
-### Interprétation des résultats
-
-```
-✅ L01 (145ms) 📝✅  # Niveau passé, note valide
-❌ L02 (89ms) 📝❌   # Niveau échoué, note invalide  
-✅ L03 (203ms) 📝❌  # Niveau passé, note manquante/invalide
-```
-
-**Légende :**
-- ✅/❌ : Test fonctionnel du code
-- 📝✅ : Note présente et format valide  
-- 📝❌ : Note manquante ou format invalide
-- (Xms) : Durée du test
-
-### Score final
-- **Base :** 20 pts selon les catégories  
-- **Bonus notes :** +2 pts si toutes les notes sont valides
-- **Total :** /22 pts
-
-**🎯 Objectifs :**
+### 🎯 **Objectifs de score :**
 - **≥18/22 :** Excellent (🎉)
-- **≥14/22 :** Bon (👍)  
+- **≥16/22 :** Très bien (👍)
+- **≥14/22 :** Bon (👌)
 - **<14/22 :** À améliorer (💪)
 
 ---
 
-## 🛠️ Développement
+## 📝 Micro-livrables - TRÈS IMPORTANT
 
-### Fichiers principaux
-- **`src/gym/levels.ts`** - Vos implémentations (À MODIFIER)
-- **`src/server.ts`** - API backend (NE PAS MODIFIER)
-- **`src/client.ts`** - Frontend demo (NE PAS MODIFIER)
-- **`data/items.json`** - Dataset (NE PAS MODIFIER)
-- **`notes/lvlXX.txt`** - Vos micro-livrables (À CRÉER)
+### Format strict requis
+Chaque fichier `notes/lvlXX.txt` **DOIT** contenir exactement ces 4 étiquettes :
 
-### Commandes utiles
-```bash
-npm run dev          # Développement avec watch
-npm run build        # Build complet  
-npm run gym          # Runner validation
-npm run clean        # Nettoyage
-npm test             # Alias pour npm run gym
+```
+IDEE: [Votre compréhension du concept principal]
+
+ERREUR_EVITEE: [Une erreur technique que vous avez évitée ou comprise]
+
+CHOIX: [Une décision d'implémentation que vous avez prise et pourquoi]
+
+CONTRE_EXEMPLE: [Un cas où cette technique ne s'applique pas ou a des limites]
 ```
 
-### Debug
-- **DevTools Network** : Observer les requêtes API
-- **Console** : Logs des erreurs TypeScript  
-- **Frontend** : http://localhost:3000 pour tests interactifs
-- **Runner détaillé** : Erreurs spécifiques par niveau
+### ✅ Exemple de bonne note (notes/lvl01.txt)
+```
+IDEE: Le destructuring permet d'extraire facilement des propriétés spécifiques d'objets de manière déclarative, évitant les accès répétés comme item.title, item.year.
+
+ERREUR_EVITEE: Ne pas confondre destructuring d'objet {title, year} avec destructuring d'array [first, second], et oublier les accolades pour l'objet de retour.
+
+CHOIX: J'ai utilisé l'opérateur spread {...item, ...update} plutôt qu'Object.assign car il crée un nouvel objet sans muter l'original et la syntaxe est plus moderne.
+
+CONTRE_EXEMPLE: Le destructuring ne fonctionne pas sur null ou undefined - il faut utiliser optional chaining (?.) ou des valeurs par défaut pour éviter les erreurs runtime.
+```
+
+### Validation automatique
+Le runner vérifie **uniquement** :
+- ✅ Présence du fichier
+- ✅ Présence des 4 étiquettes exactes 
+- ✅ Contenu non-vide (>5 caractères après étiquette)
+
+**⚠️ Pas de validation sémantique** → Évaluation manuelle nécessaire pour qualité.
+
+**🚨 Sans ces notes au bon format = -2 pts de bonus**
 
 ---
 
-## 📖 Concepts Couverts
-
-### L01-L08 : Bases & Parallélisme
-- Destructuring, spread operator, template literals
-- Closures, this/bind/call/apply, IIFE
-- Event loop (microtasks vs macrotasks)
-- Promises, async/await, Promise.all/allSettled
-- Concurrence bornée avec préservation d'ordre
-
-### L09-L12 : Résilience & Cache  
-- Retry avec exponential backoff + jitter
-- Timeout et AbortController 
-- Cache TTL avec closure + Map
-- Mémoïsation de fonctions asynchrones
-
-### L13-L17 : TypeScript Avancé
-- Type guards et assertion functions
-- Generics avec contraintes (extends keyof)
-- Result<T,E> pour gestion d'erreur fonctionnelle
-- Discriminated unions (state machines)
-- Optional chaining et null safety
-
-### L18-L20 : Fonctionnel & Metrics
-- Debounce et throttle avec contrôle fin
-- Pipelines fonctionnelles (composition)  
-- Système de métriques et monitoring
-
-### L21-L25 : Concepts Avancés (Bonus)
-- Iterators et generators (pagination lazy)
-- LRU Cache avec complexité O(1)
-- Circuit breaker pattern
-- Rate limiter (token bucket)
-- Event emitter type-safe
-
----
-
-## ❓ FAQ
-
-### Q: Mon code fonctionne mais le runner dit "failed"
-**R:** Vérifiez :
-1. Votre `STUDENT_SEED` est-il défini ?
-2. La signature de fonction est-elle exacte ?
-3. Gérez-vous tous les cas d'erreur ?
-4. Les micro-livrables sont-ils au bon format ?
-
-### Q: Puis-je utiliser des librairies externes ?
-**R:** Non. Seules les dépendances listées dans package.json sont autorisées. L'objectif est de comprendre les mécanismes internes.
-
-### Q: Le serveur répond 503, est-ce normal ?
-**R:** Oui ! C'est simulé pour tester la résilience. Implémentez retry/backoff.
-
-### Q: Combien de temps dois-je passer par niveau ?
-**R:** ~17 minutes d'effort actif. Si vous bloquez >30 min, passez au suivant et revenez plus tard.
-
-### Q: Puis-je travailler en équipe ?
-**R:** Non. Chaque étudiant doit avoir son propre STUDENT_SEED et faire son propre travail.
-
-### Q: Où trouver de l'aide sans IA ?
-**R:** 
-- Documentation MDN JavaScript/TypeScript
-- Votre cours et supports pédagogiques  
-- Pair programming avec discussions (pas partage de code)
-- Stack Overflow pour concepts généraux
-
----
-
-## 🏁 Workflow Complet Résumé
+## 🛠️ Commandes Utiles
 
 ```bash
-# 1. Setup initial
-export STUDENT_SEED="votre-nom"
-npm run setup
+# Développement
+npm run dev              # Serveur + watch + interface
+npm run gym              # Validation de votre progression
+npm run build            # Build complet
+npm run clean            # Nettoyage
 
-# 2. Pour chaque niveau
-git checkout -b lvl01
-# → Lire le mini-cours dans src/gym/levels.ts
-# → Implémenter les fonctions demandées  
-# → Créer notes/lvl01.txt avec les 4 étiquettes
-git add src/gym/levels.ts notes/lvl01.txt
-git commit -m "L01: Destructuring - implémenté + note"
-
-# 3. Validation
-npm run gym  # ✅ ou ❌ ?
-
-# 4. Répéter pour L02, L03, etc.
-
-# 5. Score final
-# ≥18/22 = 🎉 | ≥14/22 = 👍 | <14/22 = 💪
+# Debug
+npm run gym              # Voir erreurs détaillées
+DEBUG=1 npm run gym      # Mode verbose (si problème)
 ```
+
+### Variables d'environnement
+```bash
+# Seed étudiant (obligatoire)
+STUDENT_SEED="nom-etudiant"
+
+# Port serveur (optionnel)
+PORT=3000
+
+# Debug verbose (optionnel) 
+DEBUG=1
+
+# Mode formateur - bypass certains checks
+INSTRUCTOR_MODE=1
+```
+
+---
+
+## ❓ Questions Fréquentes
+
+**Q: Mon code fonctionne mais le runner dit "failed"**
+R: Vérifiez votre STUDENT_SEED, la signature exacte des fonctions et la gestion des cas d'erreur.
+
+**Q: Le serveur répond 503, c'est normal ?**
+R: Oui ! C'est simulé pour tester la résilience. Implémentez retry/backoff.
+
+**Q: Puis-je utiliser des librairies externes ?**
+R: Non. Seules les dépendances du package.json sont autorisées.
+
+**Q: Combien de temps par niveau ?**
+R: ~17 min d'effort. Si ça bloque, passez au suivant.
+
+**Q: Où trouver de l'aide SANS IA ?**
+R: Documentation MDN, vos cours, pair programming (discussion, pas partage de code).
+
+---
+
+## 🎯 Conseils pour Réussir
+
+### 🚀 **Stratégie recommandée :**
+1. **Lisez bien** chaque mini-cours avant de coder
+2. **Commencez simple** - implémentez le cas de base d'abord  
+3. **Gérez les erreurs** - toujours penser aux cas null/undefined
+4. **Testez régulièrement** avec `npm run gym`
+5. **Utilisez l'interface** démo pour comprendre visuellement
+6. **Rédigez vos notes** pendant que c'est frais dans votre tête
+
+### 💡 **Si vous bloquez :**
+- Relisez le mini-cours et les "erreurs fréquentes"
+- Testez votre code dans l'interface web
+- Vérifiez les logs d'erreur du runner
+- Discutez avec vos collègues (concepts, pas code)
+- Passez au niveau suivant, revenez plus tard
+
+### 🎨 **Qualité du code :**
+- Noms de variables descriptifs
+- Gestion propre des cas d'erreur  
+- Code lisible et idiomatique
+- Pas de copier-coller entre niveaux
+
+---
+
+## ⏰ Planning Suggéré
+
+**Si vous avez 8h réparties :**
+- **2h :** L01-L08 (bases)
+- **1h30 :** L09-L12 (résilience)  
+- **1h30 :** L13-L17 (TypeScript)
+- **1h :** L18-L20 (fonctionnel)
+- **2h :** L21-L25 (bonus si temps)
+
+**Pauses recommandées :**
+- 10 min toutes les heures
+- 30 min après L08 et L12
+
+---
+
+## 🎯 Objectifs Pédagogiques
+
+### Niveau technique attendu
+
+**À l'issue de L01-L20, les étudiants maîtrisent :**
+- ✅ Syntaxe ES6+ moderne (destructuring, spread, template literals)
+- ✅ Programmation asynchrone (Promise, async/await, concurrence)
+- ✅ Gestion d'erreurs robuste (retry, timeout, AbortController)
+- ✅ Patterns de résilience (cache, mémoïsation, backoff)
+- ✅ TypeScript avancé (generics, unions, type guards)
+- ✅ Patterns fonctionnels (composition, pipelines)
+
+### Compétences transversales
+
+- **Lecture de documentation** (mini-cours intégrés)
+- **Debug méthodique** (runner avec feedback détaillé)
+- **Workflow Git** (branches par niveau, commits structurés)
+- **Rédaction technique** (micro-livrables de compréhension)
+- **Autonomie** (validation automatique, progression libre)
+
+---
+
+## 🏁 C'est Parti !
+
+**Étapes immédiates :**
+1. ✅ Définir votre STUDENT_SEED unique
+2. ✅ Lancer `npm run setup`  
+3. ✅ Tester avec `npm run gym` → 0 niveaux passés
+4. ✅ Lancer `npm run dev`
+5. ✅ Aller sur http://localhost:3000
+6. ✅ Commencer par L01 dans `src/gym/levels.ts`
 
 **🎯 Bon entraînement et que la force async soit avec vous ! 🚀**
 
+N'hésitez pas à poser des questions **techniques non liées aux solutions** pendant l'atelier.
+
 ---
 
-*Async Gym v1.0 - Créé par votre Tech Lead TypeScript*  
-*Pour toute question technique non liée aux solutions : [contact formateur]*#   T s L A B  
- 
+## 👨‍🏫 Section Formateur
+
+### 📊 Monitoring et Métriques
+
+#### Informations du runner
+Le runner affiche :
+- **Seed étudiant** et hash généré
+- **Timings par niveau** (détection de copie si trop rapide)
+- **Nombre d'erreurs** par catégorie
+- **Statut des micro-livrables** (format + présence)
+- **Score final** /22 pts
+
+#### Alertes à surveiller
+🚨 **Indicateurs de triche potentielle :**
+- Tous les niveaux passés en <5 min chacun
+- Hash de seed identique entre étudiants différents
+- Patterns de code identiques (vérification manuelle)
+- Notes de compréhension trop similaires
+- Score parfait sans effort apparent
+
+#### Logs détaillés
+```bash
+# Activer logs verbeux pour debugging
+DEBUG=1 STUDENT_SEED="etudiant" npm run gym
+```
+
+### 🔧 Administration Technique
+
+#### Structure des fichiers
+```
+async-gym/
+├── src/
+│   ├── gym/
+│   │   ├── levels.ts      # ⚠️  Code étudiant (à modifier)
+│   │   └── runner.ts      # ✅ Validation (NE PAS modifier)  
+│   ├── server.ts          # ✅ API (NE PAS modifier)
+│   └── client.ts          # ✅ Frontend (NE PAS modifier)
+├── data/
+│   └── items.json         # ✅ Dataset (NE PAS modifier)
+├── notes/
+│   └── lvlXX.txt          # ⚠️  Notes étudiant (à créer)
+├── solutions/             # 👨‍🏫 Corrections formateur 
+└── public/                # ✅ Assets (générés)
+```
+
+#### Commandes d'administration
+```bash
+# Reset complet d'un étudiant
+npm run clean
+rm -rf notes/
+git reset --hard HEAD
+
+# Test avec seed formateur
+STUDENT_SEED="instructor" npm run gym
+
+# Build distribution pour étudiants
+npm run build
+tar --exclude='solutions' --exclude='.git' -czf async-gym-student.tar.gz .
+```
+
+### 📈 Résultats et Statistiques
+
+#### Métriques à collecter
+Pour évaluer l'efficacité de l'atelier :
+- **Temps moyen par niveau** (objectif: ~17 min)
+- **Taux de réussite par catégorie** (identifier concepts difficiles)
+- **Qualité des notes** (évaluation manuelle sur échantillon)
+- **Progression autonome** (% d'étudiants arrivant à L20+)
+
+#### Format de reporting
+```
+Étudiant: jean-dupont
+Seed: jean-dupont-3a2024
+Hash: a7b2f9e1...
+Score: 18/22 (Excellent)
+Durée totale: 6h 23min
+Niveaux bonus: L21, L22
+Notes valides: 20/20
+Patterns détectés: Aucun suspect
+```
+
+### 🆘 Support et Dépannage
+
+#### Problèmes fréquents
+**"Le runner dit failed mais mon code fonctionne"**
+- Vérifier STUDENT_SEED défini
+- Signature de fonction exacte
+- Gestion des cas d'erreur (null, undefined, réseau)
+
+**"Les tests passent trop facilement"**  
+- Seed mal configuré → tests non personnalisés
+- Vérifier hash unique dans les logs
+
+**"L'interface ne charge pas"**
+- `npm run build` pour recompiler le client
+- Vérifier que le serveur tourne sur port 3000
+
+#### Assistance technique
+En cas de problème technique non résolu :
+1. Vérifier les logs détaillés avec `DEBUG=1`
+2. Tester avec `STUDENT_SEED="instructor"` 
+3. Consulter les solutions de référence
+4. Réinstaller si nécessaire (`npm run clean && npm run setup`)
+
+---
+
+*Async Gym v1.0 - Atelier autonome JavaScript moderne & TypeScript*  
+*Temps total estimé : 8h | Score objectif : ≥14/22*
