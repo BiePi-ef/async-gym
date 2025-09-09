@@ -65,13 +65,25 @@ mutation accidentelle sans clonage.
 export const L01_extractItemInfo = (item: Item): { title: string; year: number; firstTag: string } => {
   // TODO: Utiliser destructuring pour extraire title, year et le premier tag
   // Retourner un objet avec ces valeurs (firstTag = premier élément de tags ou 'unknown')
-  throw new Error('L01_extractItemInfo not implemented');
+  try {
+    let {title, year, tags : [firstTag] } = item
+    if (firstTag === undefined ) { firstTag = "unknown"} 
+    // firstTag ?? "unknown" // why not working
+    return {title, year, firstTag}
+  } catch (e) {
+    throw new Error('error on L01_ectractItemInfo');
+  }
 };
 
 export const L01_mergeItemsData = (items: Item[], updates: Partial<Item>[]): Item[] => {
   // TODO: Pour chaque item, appliquer les updates correspondantes (même index) avec spread
   // Si pas d'update à cet index, garder l'item original
-  throw new Error('L01_mergeItemsData not implemented');
+  try {
+    let newItems = { ...items, ...updates }
+    return items
+  } catch (e) {
+    throw new Error('error on L01_mergeItemsData');
+  }
 };
 
 // =============================================================================
