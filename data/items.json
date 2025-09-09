@@ -1,0 +1,1002 @@
+[
+  {
+    "id": "ITM001",
+    "title": "The Matrix",
+    "type": "movie",
+    "category": "sci-fi",
+    "year": 1999,
+    "rating": 8.7,
+    "tags": ["action", "philosophy", "simulation"],
+    "related": ["ITM002", "ITM015", "ITM031"]
+  },
+  {
+    "id": "ITM002", 
+    "title": "Inception",
+    "type": "movie",
+    "category": "sci-fi",
+    "year": 2010,
+    "rating": 8.8,
+    "tags": ["dreams", "reality", "heist"],
+    "related": ["ITM001", "ITM003", "ITM017"]
+  },
+  {
+    "id": "ITM003",
+    "title": "Blade Runner 2049",
+    "type": "movie", 
+    "category": "sci-fi",
+    "year": 2017,
+    "rating": 8.0,
+    "tags": ["dystopia", "ai", "identity"],
+    "related": ["ITM001", "ITM002", "ITM045"]
+  },
+  {
+    "id": "ITM004",
+    "title": "Clean Code",
+    "type": "book",
+    "category": "programming",
+    "year": 2008,
+    "rating": 4.4,
+    "tags": ["software", "craftsmanship", "principles"],
+    "related": ["ITM005", "ITM032", "ITM068"]
+  },
+  {
+    "id": "ITM005",
+    "title": "You Don't Know JS",
+    "type": "book",
+    "category": "programming", 
+    "year": 2014,
+    "rating": 4.6,
+    "tags": ["javascript", "fundamentals", "async"],
+    "related": ["ITM004", "ITM021", "ITM078"]
+  },
+  {
+    "id": "ITM006",
+    "title": "MacBook Pro M3",
+    "type": "product",
+    "category": "laptop",
+    "year": 2023,
+    "rating": 4.5,
+    "tags": ["apple", "performance", "development"],
+    "related": ["ITM007", "ITM029", "ITM062"]
+  },
+  {
+    "id": "ITM007",
+    "title": "ThinkPad X1 Carbon",
+    "type": "product",
+    "category": "laptop",
+    "year": 2023,
+    "rating": 4.3,
+    "tags": ["lenovo", "business", "lightweight"],
+    "related": ["ITM006", "ITM008", "ITM063"]
+  },
+  {
+    "id": "ITM008",
+    "title": "Dell XPS 13",
+    "type": "product",
+    "category": "laptop",
+    "year": 2023,
+    "rating": 4.2,
+    "tags": ["dell", "ultrabook", "display"],
+    "related": ["ITM006", "ITM007", "ITM064"]
+  },
+  {
+    "id": "ITM009",
+    "title": "Parasite",
+    "type": "movie",
+    "category": "thriller",
+    "year": 2019,
+    "rating": 8.6,
+    "tags": ["korean", "social", "suspense"],
+    "related": ["ITM010", "ITM023", "ITM051"]
+  },
+  {
+    "id": "ITM010",
+    "title": "Oldboy",
+    "type": "movie",
+    "category": "thriller",
+    "year": 2003,
+    "rating": 8.4,
+    "tags": ["korean", "revenge", "mystery"],
+    "related": ["ITM009", "ITM011", "ITM052"]
+  },
+  {
+    "id": "ITM011",
+    "title": "The Handmaiden",
+    "type": "movie",
+    "category": "thriller",
+    "year": 2016,
+    "rating": 8.1,
+    "tags": ["korean", "plot-twist", "romance"],
+    "related": ["ITM009", "ITM010", "ITM053"]
+  },
+  {
+    "id": "ITM012",
+    "title": "Design Patterns",
+    "type": "book",
+    "category": "programming",
+    "year": 1994,
+    "rating": 4.2,
+    "tags": ["oop", "architecture", "gof"],
+    "related": ["ITM004", "ITM013", "ITM069"]
+  },
+  {
+    "id": "ITM013",
+    "title": "Refactoring",
+    "type": "book",
+    "category": "programming",
+    "year": 1999,
+    "rating": 4.3,
+    "tags": ["code-quality", "techniques", "improvement"],
+    "related": ["ITM004", "ITM012", "ITM070"]
+  },
+  {
+    "id": "ITM014",
+    "title": "iPhone 15 Pro",
+    "type": "product",
+    "category": "smartphone",
+    "year": 2023,
+    "rating": 4.4,
+    "tags": ["apple", "titanium", "camera"],
+    "related": ["ITM015", "ITM016", "ITM065"]
+  },
+  {
+    "id": "ITM015",
+    "title": "Samsung Galaxy S24",
+    "type": "product",
+    "category": "smartphone", 
+    "year": 2024,
+    "rating": 4.3,
+    "tags": ["android", "ai", "camera"],
+    "related": ["ITM014", "ITM016", "ITM066"]
+  },
+  {
+    "id": "ITM016",
+    "title": "Google Pixel 8",
+    "type": "product",
+    "category": "smartphone",
+    "year": 2023,
+    "rating": 4.2,
+    "tags": ["google", "photography", "pure-android"],
+    "related": ["ITM014", "ITM015", "ITM067"]
+  },
+  {
+    "id": "ITM017",
+    "title": "Interstellar",
+    "type": "movie",
+    "category": "sci-fi",
+    "year": 2014,
+    "rating": 8.6,
+    "tags": ["space", "time", "emotion"],
+    "related": ["ITM001", "ITM002", "ITM018"]
+  },
+  {
+    "id": "ITM018",
+    "title": "Arrival",
+    "type": "movie",
+    "category": "sci-fi",
+    "year": 2016,
+    "rating": 7.9,
+    "tags": ["aliens", "language", "time"],
+    "related": ["ITM001", "ITM017", "ITM019"]
+  },
+  {
+    "id": "ITM019",
+    "title": "Ex Machina",
+    "type": "movie",
+    "category": "sci-fi",
+    "year": 2014,
+    "rating": 7.7,
+    "tags": ["ai", "consciousness", "turing-test"],
+    "related": ["ITM001", "ITM018", "ITM020"]
+  },
+  {
+    "id": "ITM020",
+    "title": "Her",
+    "type": "movie",
+    "category": "sci-fi",
+    "year": 2013,
+    "rating": 8.0,
+    "tags": ["ai", "romance", "loneliness"],
+    "related": ["ITM019", "ITM021", "ITM054"]
+  },
+  {
+    "id": "ITM021",
+    "title": "Effective TypeScript",
+    "type": "book",
+    "category": "programming",
+    "year": 2019,
+    "rating": 4.5,
+    "tags": ["typescript", "best-practices", "types"],
+    "related": ["ITM005", "ITM022", "ITM071"]
+  },
+  {
+    "id": "ITM022",
+    "title": "Programming TypeScript",
+    "type": "book",
+    "category": "programming",
+    "year": 2019,
+    "rating": 4.2,
+    "tags": ["typescript", "comprehensive", "advanced"],
+    "related": ["ITM021", "ITM023", "ITM072"]
+  },
+  {
+    "id": "ITM023",
+    "title": "Memories of Murder",
+    "type": "movie",
+    "category": "thriller",
+    "year": 2003,
+    "rating": 8.1,
+    "tags": ["korean", "crime", "investigation"],
+    "related": ["ITM009", "ITM010", "ITM024"]
+  },
+  {
+    "id": "ITM024",
+    "title": "The Wailing",
+    "type": "movie",
+    "category": "horror",
+    "year": 2016,
+    "rating": 7.4,
+    "tags": ["korean", "supernatural", "mystery"],
+    "related": ["ITM023", "ITM025", "ITM055"]
+  },
+  {
+    "id": "ITM025",
+    "title": "Train to Busan",
+    "type": "movie",
+    "category": "horror",
+    "year": 2016,
+    "rating": 7.6,
+    "tags": ["korean", "zombie", "emotional"],
+    "related": ["ITM024", "ITM026", "ITM056"]
+  },
+  {
+    "id": "ITM026",
+    "title": "The Host",
+    "type": "movie",
+    "category": "monster",
+    "year": 2006,
+    "rating": 7.1,
+    "tags": ["korean", "monster", "environmental"],
+    "related": ["ITM025", "ITM027", "ITM057"]
+  },
+  {
+    "id": "ITM027",
+    "title": "Burning",
+    "type": "movie",
+    "category": "drama",
+    "year": 2018,
+    "rating": 7.5,
+    "tags": ["korean", "psychological", "slow-burn"],
+    "related": ["ITM026", "ITM028", "ITM058"]
+  },
+  {
+    "id": "ITM028",
+    "title": "Decision to Leave",
+    "type": "movie",
+    "category": "romance",
+    "year": 2022,
+    "rating": 7.3,
+    "tags": ["korean", "neo-noir", "complex"],
+    "related": ["ITM027", "ITM029", "ITM059"]
+  },
+  {
+    "id": "ITM029",
+    "title": "iPad Pro M2",
+    "type": "product",
+    "category": "tablet",
+    "year": 2022,
+    "rating": 4.6,
+    "tags": ["apple", "creative", "m2-chip"],
+    "related": ["ITM006", "ITM030", "ITM073"]
+  },
+  {
+    "id": "ITM030",
+    "title": "Surface Pro 9",
+    "type": "product",
+    "category": "tablet",
+    "year": 2022,
+    "rating": 4.1,
+    "tags": ["microsoft", "windows", "2-in-1"],
+    "related": ["ITM029", "ITM031", "ITM074"]
+  },
+  {
+    "id": "ITM031",
+    "title": "Galaxy Tab S9",
+    "type": "product",
+    "category": "tablet",
+    "year": 2023,
+    "rating": 4.3,
+    "tags": ["samsung", "android", "s-pen"],
+    "related": ["ITM029", "ITM030", "ITM075"]
+  },
+  {
+    "id": "ITM032",
+    "title": "The Pragmatic Programmer",
+    "type": "book",
+    "category": "programming",
+    "year": 1999,
+    "rating": 4.3,
+    "tags": ["practices", "career", "philosophy"],
+    "related": ["ITM004", "ITM033", "ITM076"]
+  },
+  {
+    "id": "ITM033",
+    "title": "Code Complete",
+    "type": "book",
+    "category": "programming",
+    "year": 2004,
+    "rating": 4.2,
+    "tags": ["construction", "quality", "comprehensive"],
+    "related": ["ITM032", "ITM034", "ITM077"]
+  },
+  {
+    "id": "ITM034",
+    "title": "Cracking the Coding Interview",
+    "type": "book",
+    "category": "programming",
+    "year": 2015,
+    "rating": 4.1,
+    "tags": ["interviews", "algorithms", "practice"],
+    "related": ["ITM033", "ITM035", "ITM078"]
+  },
+  {
+    "id": "ITM035",
+    "title": "System Design Interview",
+    "type": "book",
+    "category": "programming",
+    "year": 2020,
+    "rating": 4.4,
+    "tags": ["scalability", "architecture", "distributed"],
+    "related": ["ITM034", "ITM036", "ITM079"]
+  },
+  {
+    "id": "ITM036",
+    "title": "Designing Data-Intensive Applications",
+    "type": "book",
+    "category": "programming",
+    "year": 2017,
+    "rating": 4.6,
+    "tags": ["data", "distributed", "systems"],
+    "related": ["ITM035", "ITM037", "ITM080"]
+  },
+  {
+    "id": "ITM037",
+    "title": "Building Microservices",
+    "type": "book",
+    "category": "programming",
+    "year": 2015,
+    "rating": 4.2,
+    "tags": ["microservices", "distributed", "architecture"],
+    "related": ["ITM036", "ITM038", "ITM081"]
+  },
+  {
+    "id": "ITM038",
+    "title": "The DevOps Handbook",
+    "type": "book",
+    "category": "programming",
+    "year": 2016,
+    "rating": 4.3,
+    "tags": ["devops", "automation", "culture"],
+    "related": ["ITM037", "ITM039", "ITM082"]
+  },
+  {
+    "id": "ITM039",
+    "title": "Site Reliability Engineering",
+    "type": "book",
+    "category": "programming",
+    "year": 2016,
+    "rating": 4.1,
+    "tags": ["sre", "reliability", "google"],
+    "related": ["ITM038", "ITM040", "ITM083"]
+  },
+  {
+    "id": "ITM040",
+    "title": "Pulp Fiction",
+    "type": "movie",
+    "category": "crime",
+    "year": 1994,
+    "rating": 8.9,
+    "tags": ["tarantino", "nonlinear", "dialogue"],
+    "related": ["ITM041", "ITM042", "ITM060"]
+  },
+  {
+    "id": "ITM041",
+    "title": "Kill Bill",
+    "type": "movie",
+    "category": "action",
+    "year": 2003,
+    "rating": 8.2,
+    "tags": ["tarantino", "revenge", "martial-arts"],
+    "related": ["ITM040", "ITM042", "ITM061"]
+  },
+  {
+    "id": "ITM042",
+    "title": "Django Unchained",
+    "type": "movie",
+    "category": "western",
+    "year": 2012,
+    "rating": 8.4,
+    "tags": ["tarantino", "slavery", "revenge"],
+    "related": ["ITM040", "ITM041", "ITM062"]
+  },
+  {
+    "id": "ITM043",
+    "title": "AirPods Pro 2",
+    "type": "product",
+    "category": "audio",
+    "year": 2022,
+    "rating": 4.4,
+    "tags": ["apple", "noise-cancelling", "wireless"],
+    "related": ["ITM044", "ITM045", "ITM084"]
+  },
+  {
+    "id": "ITM044",
+    "title": "Sony WH-1000XM5",
+    "type": "product",
+    "category": "audio",
+    "year": 2022,
+    "rating": 4.6,
+    "tags": ["sony", "headphones", "premium"],
+    "related": ["ITM043", "ITM045", "ITM085"]
+  },
+  {
+    "id": "ITM045",
+    "title": "Bose QuietComfort 45",
+    "type": "product",
+    "category": "audio",
+    "year": 2021,
+    "rating": 4.3,
+    "tags": ["bose", "comfort", "noise-cancelling"],
+    "related": ["ITM043", "ITM044", "ITM086"]
+  },
+  {
+    "id": "ITM046",
+    "title": "The Godfather",
+    "type": "movie",
+    "category": "crime",
+    "year": 1972,
+    "rating": 9.2,
+    "tags": ["classic", "mafia", "family"],
+    "related": ["ITM047", "ITM048", "ITM063"]
+  },
+  {
+    "id": "ITM047",
+    "title": "The Godfather Part II",
+    "type": "movie",
+    "category": "crime",
+    "year": 1974,
+    "rating": 9.0,
+    "tags": ["sequel", "prequel", "epic"],
+    "related": ["ITM046", "ITM048", "ITM064"]
+  },
+  {
+    "id": "ITM048",
+    "title": "Goodfellas",
+    "type": "movie",
+    "category": "crime",
+    "year": 1990,
+    "rating": 8.7,
+    "tags": ["scorsese", "true-story", "rise-fall"],
+    "related": ["ITM046", "ITM047", "ITM065"]
+  },
+  {
+    "id": "ITM049",
+    "title": "Spirited Away",
+    "type": "movie",
+    "category": "animation",
+    "year": 2001,
+    "rating": 9.3,
+    "tags": ["miyazaki", "fantasy", "coming-of-age"],
+    "related": ["ITM050", "ITM051", "ITM066"]
+  },
+  {
+    "id": "ITM050",
+    "title": "Princess Mononoke",
+    "type": "movie",
+    "category": "animation",
+    "year": 1997,
+    "rating": 8.4,
+    "tags": ["miyazaki", "environment", "war"],
+    "related": ["ITM049", "ITM051", "ITM067"]
+  },
+  {
+    "id": "ITM051",
+    "title": "My Neighbor Totoro",
+    "type": "movie",
+    "category": "animation",
+    "year": 1988,
+    "rating": 8.2,
+    "tags": ["miyazaki", "childhood", "wonder"],
+    "related": ["ITM049", "ITM050", "ITM068"]
+  },
+  {
+    "id": "ITM052",
+    "title": "Akira",
+    "type": "movie",
+    "category": "animation",
+    "year": 1988,
+    "rating": 8.0,
+    "tags": ["cyberpunk", "dystopia", "psychic"],
+    "related": ["ITM053", "ITM054", "ITM069"]
+  },
+  {
+    "id": "ITM053",
+    "title": "Ghost in the Shell",
+    "type": "movie",
+    "category": "animation",
+    "year": 1995,
+    "rating": 8.0,
+    "tags": ["cyberpunk", "identity", "philosophy"],
+    "related": ["ITM052", "ITM054", "ITM070"]
+  },
+  {
+    "id": "ITM054",
+    "title": "Perfect Blue",
+    "type": "movie",
+    "category": "animation",
+    "year": 1997,
+    "rating": 8.0,
+    "tags": ["psychological", "identity", "thriller"],
+    "related": ["ITM052", "ITM053", "ITM071"]
+  },
+  {
+    "id": "ITM055",
+    "title": "Tesla Model 3",
+    "type": "product",
+    "category": "car",
+    "year": 2023,
+    "rating": 4.2,
+    "tags": ["electric", "autopilot", "minimalist"],
+    "related": ["ITM056", "ITM057", "ITM087"]
+  },
+  {
+    "id": "ITM056",
+    "title": "BMW i4",
+    "type": "product",
+    "category": "car",
+    "year": 2023,
+    "rating": 4.1,
+    "tags": ["electric", "luxury", "performance"],
+    "related": ["ITM055", "ITM057", "ITM088"]
+  },
+  {
+    "id": "ITM057",
+    "title": "Audi e-tron GT",
+    "type": "product",
+    "category": "car",
+    "year": 2023,
+    "rating": 4.3,
+    "tags": ["electric", "sporty", "premium"],
+    "related": ["ITM055", "ITM056", "ITM089"]
+  },
+  {
+    "id": "ITM058",
+    "title": "JavaScript: The Good Parts",
+    "type": "book",
+    "category": "programming",
+    "year": 2008,
+    "rating": 4.0,
+    "tags": ["javascript", "fundamentals", "concise"],
+    "related": ["ITM005", "ITM059", "ITM090"]
+  },
+  {
+    "id": "ITM059",
+    "title": "Eloquent JavaScript",
+    "type": "book",
+    "category": "programming",
+    "year": 2018,
+    "rating": 4.2,
+    "tags": ["javascript", "comprehensive", "modern"],
+    "related": ["ITM058", "ITM060", "ITM091"]
+  },
+  {
+    "id": "ITM060",
+    "title": "Modern JavaScript for the Impatient",
+    "type": "book",
+    "category": "programming",
+    "year": 2020,
+    "rating": 4.1,
+    "tags": ["javascript", "es6+", "practical"],
+    "related": ["ITM059", "ITM061", "ITM092"]
+  },
+  {
+    "id": "ITM061",
+    "title": "Learning React",
+    "type": "book",
+    "category": "programming",
+    "year": 2020,
+    "rating": 4.2,
+    "tags": ["react", "frontend", "hooks"],
+    "related": ["ITM060", "ITM062", "ITM093"]
+  },
+  {
+    "id": "ITM062",
+    "title": "React Up & Running",
+    "type": "book",
+    "category": "programming",
+    "year": 2021,
+    "rating": 4.0,
+    "tags": ["react", "practical", "components"],
+    "related": ["ITM061", "ITM063", "ITM094"]
+  },
+  {
+    "id": "ITM063",
+    "title": "Vue.js: Up and Running",
+    "type": "book",
+    "category": "programming",
+    "year": 2018,
+    "rating": 4.1,
+    "tags": ["vue", "frontend", "progressive"],
+    "related": ["ITM062", "ITM064", "ITM095"]
+  },
+  {
+    "id": "ITM064",
+    "title": "Angular: The Complete Guide",
+    "type": "book",
+    "category": "programming", 
+    "year": 2019,
+    "rating": 4.0,
+    "tags": ["angular", "typescript", "enterprise"],
+    "related": ["ITM063", "ITM065", "ITM096"]
+  },
+  {
+    "id": "ITM065",
+    "title": "Node.js Design Patterns",
+    "type": "book",
+    "category": "programming",
+    "year": 2020,
+    "rating": 4.3,
+    "tags": ["nodejs", "patterns", "async"],
+    "related": ["ITM064", "ITM066", "ITM097"]
+  },
+  {
+    "id": "ITM066",
+    "title": "Express in Action",
+    "type": "book",
+    "category": "programming",
+    "year": 2016,
+    "rating": 4.1,
+    "tags": ["express", "nodejs", "backend"],
+    "related": ["ITM065", "ITM067", "ITM098"]
+  },
+  {
+    "id": "ITM067",
+    "title": "RESTful Web APIs",
+    "type": "book",
+    "category": "programming",
+    "year": 2013,
+    "rating": 4.0,
+    "tags": ["rest", "api", "web-services"],
+    "related": ["ITM066", "ITM068", "ITM099"]
+  },
+  {
+    "id": "ITM068",
+    "title": "GraphQL in Action",
+    "type": "book",
+    "category": "programming",
+    "year": 2021,
+    "rating": 4.2,
+    "tags": ["graphql", "api", "query-language"],
+    "related": ["ITM067", "ITM069", "ITM100"]
+  },
+  {
+    "id": "ITM069",
+    "title": "The Dark Knight",
+    "type": "movie",
+    "category": "superhero",
+    "year": 2008,
+    "rating": 9.0,
+    "tags": ["batman", "joker", "chaos"],
+    "related": ["ITM070", "ITM071", "ITM001"]
+  },
+  {
+    "id": "ITM070",
+    "title": "Batman Begins",
+    "type": "movie",
+    "category": "superhero",
+    "year": 2005,
+    "rating": 8.2,
+    "tags": ["origin", "fear", "training"],
+    "related": ["ITM069", "ITM071", "ITM002"]
+  },
+  {
+    "id": "ITM071",
+    "title": "The Dark Knight Rises",
+    "type": "movie",
+    "category": "superhero",
+    "year": 2012,
+    "rating": 8.4,
+    "tags": ["conclusion", "bane", "redemption"],
+    "related": ["ITM069", "ITM070", "ITM003"]
+  },
+  {
+    "id": "ITM072",
+    "title": "Iron Man",
+    "type": "movie",
+    "category": "superhero",
+    "year": 2008,
+    "rating": 7.9,
+    "tags": ["mcu", "origin", "technology"],
+    "related": ["ITM073", "ITM074", "ITM004"]
+  },
+  {
+    "id": "ITM073",
+    "title": "The Avengers",
+    "type": "movie",
+    "category": "superhero",
+    "year": 2012,
+    "rating": 8.0,
+    "tags": ["team", "invasion", "unity"],
+    "related": ["ITM072", "ITM074", "ITM005"]
+  },
+  {
+    "id": "ITM074",
+    "title": "Avengers: Endgame",
+    "type": "movie",
+    "category": "superhero",
+    "year": 2019,
+    "rating": 8.4,
+    "tags": ["finale", "time-travel", "sacrifice"],
+    "related": ["ITM072", "ITM073", "ITM006"]
+  },
+  {
+    "id": "ITM075",
+    "title": "Spider-Man: Into the Spider-Verse",
+    "type": "movie",
+    "category": "animation",
+    "year": 2018,
+    "rating": 8.4,
+    "tags": ["spider-man", "multiverse", "innovative"],
+    "related": ["ITM076", "ITM077", "ITM007"]
+  },
+  {
+    "id": "ITM076",
+    "title": "Spider-Man: Across the Spider-Verse",
+    "type": "movie",
+    "category": "animation",
+    "year": 2023,
+    "rating": 8.7,
+    "tags": ["sequel", "art-style", "emotional"],
+    "related": ["ITM075", "ITM077", "ITM008"]
+  },
+  {
+    "id": "ITM077",
+    "title": "The Incredibles",
+    "type": "movie",
+    "category": "animation",
+    "year": 2004,
+    "rating": 8.0,
+    "tags": ["pixar", "family", "superpowers"],
+    "related": ["ITM075", "ITM076", "ITM009"]
+  },
+  {
+    "id": "ITM078",
+    "title": "Nintendo Switch OLED",
+    "type": "product",
+    "category": "gaming",
+    "year": 2021,
+    "rating": 4.4,
+    "tags": ["nintendo", "portable", "oled-screen"],
+    "related": ["ITM079", "ITM080", "ITM010"]
+  },
+  {
+    "id": "ITM079",
+    "title": "PlayStation 5",
+    "type": "product",
+    "category": "gaming",
+    "year": 2020,
+    "rating": 4.5,
+    "tags": ["sony", "4k", "exclusives"],
+    "related": ["ITM078", "ITM080", "ITM011"]
+  },
+  {
+    "id": "ITM080",
+    "title": "Xbox Series X",
+    "type": "product",
+    "category": "gaming",
+    "year": 2020,
+    "rating": 4.4,
+    "tags": ["microsoft", "powerful", "game-pass"],
+    "related": ["ITM078", "ITM079", "ITM012"]
+  },
+  {
+    "id": "ITM081",
+    "title": "Steam Deck",
+    "type": "product",
+    "category": "gaming",
+    "year": 2022,
+    "rating": 4.2,
+    "tags": ["valve", "portable-pc", "linux"],
+    "related": ["ITM078", "ITM082", "ITM013"]
+  },
+  {
+    "id": "ITM082",
+    "title": "ROG Ally",
+    "type": "product",
+    "category": "gaming",
+    "year": 2023,
+    "rating": 4.0,
+    "tags": ["asus", "handheld", "windows"],
+    "related": ["ITM081", "ITM083", "ITM014"]
+  },
+  {
+    "id": "ITM083",
+    "title": "Meta Quest 3",
+    "type": "product",
+    "category": "vr",
+    "year": 2023,
+    "rating": 4.1,
+    "tags": ["meta", "mixed-reality", "standalone"],
+    "related": ["ITM082", "ITM084", "ITM015"]
+  },
+  {
+    "id": "ITM084",
+    "title": "Apple Vision Pro",
+    "type": "product",
+    "category": "vr",
+    "year": 2024,
+    "rating": 3.8,
+    "tags": ["apple", "premium", "spatial-computing"],
+    "related": ["ITM083", "ITM085", "ITM016"]
+  },
+  {
+    "id": "ITM085",
+    "title": "PICO 4",
+    "type": "product",
+    "category": "vr",
+    "year": 2022,
+    "rating": 4.0,
+    "tags": ["bytedance", "affordable", "wireless"],
+    "related": ["ITM083", "ITM084", "ITM017"]
+  },
+  {
+    "id": "ITM086",
+    "title": "M2 MacBook Air",
+    "type": "product",
+    "category": "laptop",
+    "year": 2022,
+    "rating": 4.6,
+    "tags": ["apple", "efficient", "fanless"],
+    "related": ["ITM006", "ITM087", "ITM018"]
+  },
+  {
+    "id": "ITM087",
+    "title": "Framework Laptop",
+    "type": "product",
+    "category": "laptop",
+    "year": 2023,
+    "rating": 4.2,
+    "tags": ["modular", "repairable", "sustainable"],
+    "related": ["ITM086", "ITM088", "ITM019"]
+  },
+  {
+    "id": "ITM088",
+    "title": "System76 Lemur Pro",
+    "type": "product",
+    "category": "laptop",
+    "year": 2023,
+    "rating": 4.1,
+    "tags": ["linux", "open-source", "lightweight"],
+    "related": ["ITM087", "ITM089", "ITM020"]
+  },
+  {
+    "id": "ITM089",
+    "title": "Dune",
+    "type": "movie",
+    "category": "sci-fi",
+    "year": 2021,
+    "rating": 8.0,
+    "tags": ["epic", "desert", "prophecy"],
+    "related": ["ITM001", "ITM090", "ITM021"]
+  },
+  {
+    "id": "ITM090",
+    "title": "Dune: Part Two",
+    "type": "movie",
+    "category": "sci-fi",
+    "year": 2024,
+    "rating": 8.6,
+    "tags": ["sequel", "war", "destiny"],
+    "related": ["ITM089", "ITM091", "ITM022"]
+  },
+  {
+    "id": "ITM091",
+    "title": "Oppenheimer",
+    "type": "movie",
+    "category": "biography",
+    "year": 2023,
+    "rating": 8.3,
+    "tags": ["nolan", "atomic-bomb", "moral-dilemma"],
+    "related": ["ITM090", "ITM092", "ITM023"]
+  },
+  {
+    "id": "ITM092",
+    "title": "Barbie",
+    "type": "movie",
+    "category": "comedy",
+    "year": 2023,
+    "rating": 6.9,
+    "tags": ["pink", "existential", "meta"],
+    "related": ["ITM091", "ITM093", "ITM024"]
+  },
+  {
+    "id": "ITM093",
+    "title": "Everything Everywhere All at Once",
+    "type": "movie",
+    "category": "sci-fi",
+    "year": 2022,
+    "rating": 7.8,
+    "tags": ["multiverse", "family", "absurd"],
+    "related": ["ITM092", "ITM094", "ITM025"]
+  },
+  {
+    "id": "ITM094",
+    "title": "The Banshees of Inisherin",
+    "type": "movie",
+    "category": "drama",
+    "year": 2022,
+    "rating": 7.7,
+    "tags": ["friendship", "isolation", "dark-comedy"],
+    "related": ["ITM093", "ITM095", "ITM026"]
+  },
+  {
+    "id": "ITM095",
+    "title": "Top Gun: Maverick",
+    "type": "movie",
+    "category": "action",
+    "year": 2022,
+    "rating": 8.3,
+    "tags": ["sequel", "aviation", "legacy"],
+    "related": ["ITM094", "ITM096", "ITM027"]
+  },
+  {
+    "id": "ITM096",
+    "title": "Avatar: The Way of Water",
+    "type": "movie",
+    "category": "sci-fi",
+    "year": 2022,
+    "rating": 7.6,
+    "tags": ["sequel", "underwater", "family"],
+    "related": ["ITM095", "ITM097", "ITM028"]
+  },
+  {
+    "id": "ITM097",
+    "title": "The Batman",
+    "type": "movie",
+    "category": "superhero",
+    "year": 2022,
+    "rating": 7.8,
+    "tags": ["detective", "noir", "riddler"],
+    "related": ["ITM096", "ITM098", "ITM029"]
+  },
+  {
+    "id": "ITM098",
+    "title": "Black Panther: Wakanda Forever",
+    "type": "movie",
+    "category": "superhero",
+    "year": 2022,
+    "rating": 6.7,
+    "tags": ["legacy", "grief", "underwater"],
+    "related": ["ITM097", "ITM099", "ITM030"]
+  },
+  {
+    "id": "ITM099",
+    "title": "Doctor Strange in the Multiverse of Madness",
+    "type": "movie",
+    "category": "superhero",
+    "year": 2022,
+    "rating": 6.9,
+    "tags": ["multiverse", "horror", "variants"],
+    "related": ["ITM098", "ITM100", "ITM031"]
+  },
+  {
+    "id": "ITM100",
+    "title": "Thor: Love and Thunder",
+    "type": "movie",
+    "category": "superhero",
+    "year": 2022,
+    "rating": 6.2,
+    "tags": ["comedy", "gods", "romance"],
+    "related": ["ITM099", "ITM001", "ITM032"]
+  }
+]
