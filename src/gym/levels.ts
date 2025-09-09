@@ -136,14 +136,27 @@ export const L03_createUrlBuilder = (baseUrl: string): ((endpoint: string, param
   // TODO: Retourner une fonction qui prend un endpoint et params optionnels
   // et construit l'URL complète avec template literals
   // Ex: builder('/search', {q: 'matrix'}) => 'http://localhost:3000/api/search?q=matrix'
-  throw new Error('L03_createUrlBuilder not implemented');
+  return (endpoint: string, params?: Record<string, string>) => {
+    let paramsString: string = ""
+    if (params) {
+      for (let [key, value] of Object.entries(params)) {
+        let tempo = key?.concat("=", value)
+        if (paramsString.length >= 1) {
+          paramsString.concat(`&${tempo}`)
+        } else { paramsString.concat(`${tempo}`) }
+      }
+    }
+    return `${baseUrl}/${endpoint}?${paramsString}`
+  }
 };
 
 export const L03_createItemFormatter = (template: string): ((item: Item) => string) => {
   // TODO: Retourner une fonction qui formate un Item selon le template
   // template peut contenir ${title}, ${year}, ${rating}, etc.
   // Ex: formatter('${title} (${year})') appliqué sur un item => 'Matrix (1999)'
-  throw new Error('L03_createItemFormatter not implemented');
+  return (item:Item) => {
+    return template.replace(/\$\{(\w+)\}/g, (_, key) => String((item as any)[key] ?? ""))
+  }
 };
 
 // =============================================================================
