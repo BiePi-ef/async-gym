@@ -1,6 +1,6 @@
-IDEE:
+IDEE: Comment puis-je donner des arguments à la fonction retournée par ma 1ère fonction ?
 
-ERREUR_EVITEE:
+ERREUR_EVITEE: je ne sais pas je n'arrive pas à faire fonctionner les tests
 
 CHOIX:
 
