@@ -367,7 +367,7 @@ const runLevelTests = async (): Promise<TestResult[]> => {
       results.push({
         level,
         passed,
-        error: errorMessage || undefined,
+        error: errorMessage || '',
         duration: levelDuration,
         noteChecked: noteExists,
         noteValid: noteValid

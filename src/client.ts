@@ -56,7 +56,7 @@ class Metrics {
 }
 
 class Debouncer<T extends any[]> {
-  private timer: number | null = null;
+  private timer: ReturnType<typeof setTimeout> | null = null;
   
   constructor(
     private fn: (...args: T) => void | Promise<void>,
@@ -159,8 +159,11 @@ class AppState {
   private searchThrottler: Throttler<[string]> | null = null;
   
   setSearchMode(mode: 'debounce' | 'throttle', delay: number): void {
-    this.searchDebouncer = new Debouncer(this.performSearch.bind(this), delay);
-    this.searchThrottler = new Throttler(this.performSearch.bind(this), delay);
+    if (mode === 'debounce') {
+      this.searchDebouncer = new Debouncer(this.performSearch.bind(this), delay);
+    } else if (mode === 'throttle') {
+      this.searchThrottler = new Throttler(this.performSearch.bind(this), delay);
+    }
   }
   
   search(query: string, mode: 'debounce' | 'throttle' | 'immediate'): void {

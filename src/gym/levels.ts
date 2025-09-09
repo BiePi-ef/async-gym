@@ -132,14 +132,14 @@ la capture de variables, fuites mémoire avec closures.
 **Objectif :** Implémenter createUrlBuilder et createItemFormatter
 `;
 
-export const L03_createUrlBuilder = (baseUrl: string) => {
+export const L03_createUrlBuilder = (baseUrl: string): ((endpoint: string, params?: Record<string, string>) => string) => {
   // TODO: Retourner une fonction qui prend un endpoint et params optionnels
   // et construit l'URL complète avec template literals
   // Ex: builder('/search', {q: 'matrix'}) => 'http://localhost:3000/api/search?q=matrix'
   throw new Error('L03_createUrlBuilder not implemented');
 };
 
-export const L03_createItemFormatter = (template: string) => {
+export const L03_createItemFormatter = (template: string): ((item: Item) => string) => {
   // TODO: Retourner une fonction qui formate un Item selon le template
   // template peut contenir ${title}, ${year}, ${rating}, etc.
   // Ex: formatter('${title} (${year})') appliqué sur un item => 'Matrix (1999)'
@@ -184,7 +184,7 @@ export class L04_ItemProcessor {
   }
 }
 
-export const L04_bindMethods = (processor: L04_ItemProcessor, methodNames: string[]) => {
+export const L04_bindMethods = (processor: L04_ItemProcessor, methodNames: string[]): Record<string, any> => {
   // TODO: Retourner un objet où chaque méthode spécifiée est bindée
   // Ex: bindMethods(proc, ['processTitle']) => { processTitle: func }
   throw new Error('L04_bindMethods not implemented');
@@ -561,14 +561,14 @@ inférence de type incorrecte.
 **Objectif :** Implémenter createFilterer et createMapper
 `;
 
-export const L14_createFilterer = <T>() => ({
+export const L14_createFilterer = <T>() => {
   // TODO: Retourner objet avec méthodes chainables :
   // - where: (predicate: (item: T) => boolean) => FilterBuilder<T>  
   // - and: (predicate: (item: T) => boolean) => FilterBuilder<T>
   // - execute: (items: T[]) => T[]
   // Permet usage: createFilterer<Item>().where(i => i.year > 2000).and(i => i.rating > 8).execute(items)
   throw new Error('L14_createFilterer not implemented');
-});
+};
 
 export const L14_createMapper = <TInput, TOutput>(
   mappingFn: (input: TInput) => TOutput
@@ -606,7 +606,7 @@ export type Result<T, E = string> =
   | { success: true; value: T }
   | { success: false; error: E };
 
-export const L15_createResultUtils = () => ({
+export const L15_createResultUtils = () => {
   // TODO: Implémenter utilities pour Result :
   // - ok: <T>(value: T) => Result<T, never>
   // - err: <E>(error: E) => Result<never, E>  
@@ -614,7 +614,7 @@ export const L15_createResultUtils = () => ({
   // - flatMap: <T, U, E>(result: Result<T, E>, fn: (value: T) => Result<U, E>) => Result<U, E>
   // - isOk: <T, E>(result: Result<T, E>) => result is {success: true; value: T}
   throw new Error('L15_createResultUtils not implemented');
-});
+};
 
 // =============================================================================
 // NIVEAU 16 : DISCRIMINATED UNIONS (~17min)
@@ -680,23 +680,23 @@ ne pas différencier undefined et null.
 **Objectif :** Implémenter safeNavigator et createNullSafeParser
 `;
 
-export const L17_safeNavigator = <T>(obj: T) => ({
+export const L17_safeNavigator = <T>(obj: T) => {
   // TODO: Retourner objet avec méthodes chainables pour navigation sûre :
   // - get: <K extends keyof T>(key: K) => SafeNavigator<T[K] | undefined>
   // - default: (defaultValue: any) => any (retourne defaultValue si undefined/null)
   // - map: <U>(fn: (value: T) => U) => SafeNavigator<U | undefined>
   // - value: propriété qui retourne la valeur actuelle
   throw new Error('L17_safeNavigator not implemented');
-});
+};
 
-export const L17_createNullSafeParser = () => ({
+export const L17_createNullSafeParser = () => {
   // TODO: Parser qui gère undefined/null gracieusement :
   // - parseString: (value: unknown, defaultValue?: string) => string
   // - parseNumber: (value: unknown, defaultValue?: number) => number  
   // - parseArray: <T>(value: unknown, defaultValue?: T[]) => T[]
   // - parseObject: <T>(value: unknown, defaultValue?: T) => T
   throw new Error('L17_createNullSafeParser not implemented');
-});
+};
 
 // =============================================================================
 // NIVEAU 18 : DEBOUNCE ET THROTTLE (~17min)
@@ -765,7 +765,7 @@ types incompatibles dans chaîne.
 **Objectif :** Implémenter createPipeline et chainableOperations
 `;
 
-export const L19_createPipeline = () => ({
+export const L19_createPipeline = () => {
   // TODO: Retourner objet avec méthodes chainables pour transformer données :
   // - from: <T>(data: T[]) => Pipeline<T>
   // - filter: (predicate: (item: T) => boolean) => Pipeline<T>
@@ -775,7 +775,7 @@ export const L19_createPipeline = () => ({
   // - take: (count: number) => Pipeline<T>
   // - execute: () => T[] (retourne résultat final)
   throw new Error('L19_createPipeline not implemented');
-});
+};
 
 // =============================================================================
 // NIVEAU 20 : MÉTRIQUES ET MONITORING (~17min)

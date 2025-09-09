@@ -53,7 +53,9 @@ try {
   items = [...allItems];
   for (let i = items.length - 1; i > 0; i--) {
     const j = Math.floor(seededRandom.next() * (i + 1));
-    [items[i], items[j]] = [items[j], items[i]];
+    const temp = items[j]!;
+    items[j] = items[i]!;
+    items[i] = temp;
   }
   
   console.log(`✅ Loaded ${items.length} items with seed: ${STUDENT_SEED}`);
@@ -123,7 +125,7 @@ app.get('/api/health', async (req, res) => {
     });
   }
   
-  res.json({ 
+  return res.json({ 
     status: 'ok', 
     timestamp: Date.now(),
     seed: STUDENT_SEED,
@@ -154,7 +156,7 @@ app.get('/api/search', async (req, res) => {
   
   const results = searchItems(q, limitNum);
   
-  res.json({
+  return res.json({
     query: q,
     total: results.length,
     results: results
@@ -178,7 +180,7 @@ app.get('/api/item/:id', async (req, res) => {
     return res.status(404).json({ error: 'Item not found' });
   }
   
-  res.json(item);
+  return res.json(item);
 });
 
 app.get('/api/randomRelated/:id', async (req, res) => {
@@ -206,7 +208,7 @@ app.get('/api/randomRelated/:id', async (req, res) => {
   
   const related = getRelatedItems(id, countNum);
   
-  res.json({
+  return res.json({
     base_item: item.title,
     count: related.length,
     related: related
