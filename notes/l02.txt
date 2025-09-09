@@ -1,7 +1,7 @@
-IDEE:
+IDEE: aucune
 
-ERREUR_EVITEE:
+ERREUR_EVITEE: je pense je suis tombé dedans pour le lv2-1. Par contre mon lv2-2 est pas mal je pense
 
-CHOIX:
+CHOIX: pas vraiment non
 
-CONTRE_EXEMPLE:
+CONTRE_EXEMPLE: on nous demande un type Item[], mais ca ne marche pas avec un objet de type Set. J'ai bricolé pour que ça marche...
