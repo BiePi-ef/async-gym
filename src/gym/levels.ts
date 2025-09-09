@@ -101,14 +101,30 @@ muter directement les objets.
 export const L02_deduplicateItems = (items: Item[]): Item[] => {
   // TODO: Retourner items sans doublons (basé sur l'id)
   // Utiliser Set pour tracker les IDs vus
-  throw new Error('L02_deduplicateItems not implemented');
+  try {
+    let newItems = new Set<Item>()
+    items.forEach((e) => newItems.add(e))
+    let newnewItems = <Item[]>[]
+    newItems.forEach(e=>newnewItems.push(e))
+    return newnewItems
+  } catch (e) {
+    throw new Error('error with L02_deduplicateItems');
+  }
 };
 
 export const L02_createItemIndex = (items: Item[]): Map<string, Item[]> => {
   // TODO: Créer une Map où chaque clé est une catégorie
   // et chaque valeur est un array des items de cette catégorie
-  throw new Error('L02_createItemIndex not implemented');
-};
+  try {
+    let newItems = new Map<string, Item[]>()
+    items.forEach(e=> {
+      newItems.set(`${e.category}`, [...(newItems.get(`${e.category}`) ?? []), e])
+    })
+
+    return newItems
+  } catch (e) {
+    throw new Error('error with L02_createItemIndex');
+  }};
 
 // =============================================================================
 // NIVEAU 03 : TEMPLATE LITERALS ET CLOSURES (~17min)
